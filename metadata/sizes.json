@@ -126,8 +126,8 @@
   },
   {
     "path": "family/main/pro-plus.txt",
-    "bytes": 33782029,
-    "entries": 1769650
+    "bytes": 33782173,
+    "entries": 1769656
   },
   {
     "path": "family/main/pro.txt",
@@ -136,8 +136,8 @@
   },
   {
     "path": "family/main/ultimate.txt",
-    "bytes": 48862985,
-    "entries": 2347190
+    "bytes": 48863129,
+    "entries": 2347196
   },
   {
     "path": "lists/apps/gaming/full/anti-cheat-telemetry.txt",
@@ -3536,8 +3536,8 @@
   },
   {
     "path": "lists/privacy/full/ads.txt",
-    "bytes": 4551161,
-    "entries": 218123
+    "bytes": 4551277,
+    "entries": 218128
   },
   {
     "path": "lists/privacy/full/affiliate-tracking.txt",
@@ -3631,8 +3631,8 @@
   },
   {
     "path": "lists/privacy/full/push-notifications.txt",
-    "bytes": 2258,
-    "entries": 73
+    "bytes": 2283,
+    "entries": 74
   },
   {
     "path": "lists/privacy/full/recommendations.txt",
@@ -3666,8 +3666,8 @@
   },
   {
     "path": "lists/privacy/full/trackers.txt",
-    "bytes": 2182430,
-    "entries": 106915
+    "bytes": 2182458,
+    "entries": 106916
   },
   {
     "path": "lists/privacy/full/tracking-pixels.txt",
@@ -3691,8 +3691,8 @@
   },
   {
     "path": "lists/privacy/main/pro-plus.txt",
-    "bytes": 7217502,
-    "entries": 344214
+    "bytes": 7217646,
+    "entries": 344220
   },
   {
     "path": "lists/privacy/main/pro.txt",
@@ -3701,8 +3701,8 @@
   },
   {
     "path": "lists/privacy/main/ultimate.txt",
-    "bytes": 7313898,
-    "entries": 348192
+    "bytes": 7314042,
+    "entries": 348198
   },
   {
     "path": "lists/regional/cn.txt",
@@ -5151,27 +5151,27 @@
   },
   {
     "path": "profiles/light.txt",
-    "bytes": 4944206,
-    "entries": 234013
+    "bytes": 4944322,
+    "entries": 234018
   },
   {
     "path": "profiles/normal.txt",
-    "bytes": 7199779,
-    "entries": 342238
+    "bytes": 7199923,
+    "entries": 342244
   },
   {
     "path": "profiles/pro-plus.txt",
-    "bytes": 8137133,
-    "entries": 382467
+    "bytes": 8137277,
+    "entries": 382473
   },
   {
     "path": "profiles/pro.txt",
-    "bytes": 7864507,
-    "entries": 370387
+    "bytes": 7864651,
+    "entries": 370393
   },
   {
     "path": "profiles/ultimate.txt",
-    "bytes": 102628651,
-    "entries": 5118112
+    "bytes": 102628795,
+    "entries": 5118118
   }
 ]

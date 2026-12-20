@@ -7,7 +7,7 @@
 # Risk: variabel
 # Data status: abgeleitet
 # Data method: derived-keyword
-# Entries: 73
+# Entries: 74
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 #
@@ -75,6 +75,7 @@ sonae.pushwoosh.com
 sozcu.pushwoosh.com
 sport1.pushwoosh.com
 stat.pushwoosh.com
+static-eu.cleverpush.com
 status.pushwoosh.com
 sulake.pushwoosh.com
 tdw.pushwoosh.com

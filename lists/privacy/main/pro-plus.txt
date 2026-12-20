@@ -7,7 +7,7 @@
 # Risk: Mittel
 # Data status: befuellt
 # Data method: generated-tier
-# Entries: 344214
+# Entries: 344220
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 #
@@ -69975,6 +69975,7 @@ atrocidades.net
 atrocityfingernail.com
 atryzvsn.com
 ats-intl.everesttech.net
+ats-wrapper.privacymanager.io
 ats.everesttech.net
 ats.everesttech.netats.everesttech.net
 ats.otto.de
@@ -134427,6 +134428,7 @@ geo.opt8.co
 geo.pcmag.com
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.q5media.net
 geo.qualaroo.com
 geo.query.yahoo.com
@@ -238043,6 +238045,7 @@ prebid.streema.com
 prebid.technoratimedia.com
 prebid.timesofindia.com
 prebid.yobee.it
+prebid2.cwi.re
 prebidbuilder.snigelweb.com
 prebidcdn.com
 prebidmanager.com
@@ -275198,6 +275201,7 @@ sponsor1.com
 sponsor4cash.de
 sponsorads.de
 sponsorcounter.de
+sponsored-ads.amazon.de
 sponsored.com
 sponsoredby.me
 sponsoredlinks.nationalgeographic.com
@@ -286205,6 +286209,7 @@ static-direct.kameleoon.com
 static-down.hyprmx.com
 static-dscn.net
 static-eb.media.net
+static-eu.cleverpush.com
 static-euw1.dynamicyield.com
 static-failover.go.sonobi.com
 static-hwcdn.exoclick.com
@@ -331095,6 +331100,7 @@ www.bs.serving-sys.com
 www.bsitm3.com
 www.bsw.digitru.st
 www.bt.emsecure.net
+www.btd-zaz.tq-tungsten.com
 www.btdirectnav.com
 www.btnativenav.com
 www.btprmnav.com

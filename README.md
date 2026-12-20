@@ -64,11 +64,11 @@ Du möchtest möglichst wenig selbst zusammenstellen? Dann wähle **genau ein Ge
 
 | Profil | Einträge | Schutz | Kompatibilität | Geeignet für | Liste |
 | --- | :---: | --- | :---: | --- | --- |
-| 🟩 **Light** | 234.013 | Blockiert Werbung und sehr eindeutig zuordenbare Tracker. Maximale Rücksicht auf Webseiten, Apps und Gerätefunktionen. | 🟢 Sehr hoch | Einsteiger / maximale Kompatibilität | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/light.txt) |
-| 🟦 **Normal** | 342.238 | Light + allgemeines Tracking, Analytics und erste Telemetrie-Endpunkte. | 🟢 Hoch | Normale Heimnetze | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/normal.txt) |
-| 🟨 **Pro ⭐** | 370.387 | Umfangreicher Schutz vor Ads, Trackern, Analytics, App-/Mobile-Tracking und Telemetrie bei möglichst normaler Nutzung. | 🟢 Hoch | **Für die meisten Nutzer** | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/pro.txt) |
-| 🟧 **Pro++** | 382.467 | Pro + aggressivere Privacy-, Telemetrie- und Geräte-Tracker. | 🟡 Mittel | Erfahrene Nutzer | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/pro-plus.txt) |
-| 🟥 **Ultimate** | 5.118.112 | Maximale allgemeine Ads-/Tracking-/Telemetry-Abdeckung. Höheres False-Positive-Risiko. | 🟠 Erhöht | Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/ultimate.txt) |
+| 🟩 **Light** | 234.018 | Blockiert Werbung und sehr eindeutig zuordenbare Tracker. Maximale Rücksicht auf Webseiten, Apps und Gerätefunktionen. | 🟢 Sehr hoch | Einsteiger / maximale Kompatibilität | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/light.txt) |
+| 🟦 **Normal** | 342.244 | Light + allgemeines Tracking, Analytics und erste Telemetrie-Endpunkte. | 🟢 Hoch | Normale Heimnetze | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/normal.txt) |
+| 🟨 **Pro ⭐** | 370.393 | Umfangreicher Schutz vor Ads, Trackern, Analytics, App-/Mobile-Tracking und Telemetrie bei möglichst normaler Nutzung. | 🟢 Hoch | **Für die meisten Nutzer** | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/pro.txt) |
+| 🟧 **Pro++** | 382.473 | Pro + aggressivere Privacy-, Telemetrie- und Geräte-Tracker. | 🟡 Mittel | Erfahrene Nutzer | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/pro-plus.txt) |
+| 🟥 **Ultimate** | 5.118.118 | Maximale allgemeine Ads-/Tracking-/Telemetry-Abdeckung. Höheres False-Positive-Risiko. | 🟠 Erhöht | Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/ultimate.txt) |
 
 > ⭐ **Empfohlen:** `Pro` – hoher Datenschutz bei möglichst guter Kompatibilität.
 
@@ -98,7 +98,7 @@ Du möchtest möglichst wenig selbst zusammenstellen? Dann wähle **genau ein Ge
 
 | Profil | Einträge | Schutz | Geeignet für | Liste |
 | --- | :---: | --- | --- | --- |
-| 💎 **All-in** | 5.118.453 | Alle Schutz- und Blockierbereiche in einer Gesamtliste | Testsysteme, stark kontrollierte Netze, Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/all-in.txt) |
+| 💎 **All-in** | 5.118.459 | Alle Schutz- und Blockierbereiche in einer Gesamtliste | Testsysteme, stark kontrollierte Netze, Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/profiles/all-in.txt) |
 
 <!-- ALL-IN-BANNER-END -->
 
@@ -147,8 +147,8 @@ Du möchtest möglichst wenig selbst zusammenstellen? Dann wähle **genau ein Ge
 | 🟩 **Light** | 998.924 | Grundlegender Jugendschutz mit geringer Einschränkung | Jüngere Nutzer mit viel Freiraum | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/light.txt) |
 | 🟦 **Normal** | 1.419.159 | Adult + Gambling + SafeSearch-Basis | Familiennetzwerke | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/normal.txt) |
 | 🟨 **Pro ⭐** | 1.430.117 | Normal + Drugs + Violence + Weapons + Dating | **Empfohlen für Kindergeräte** | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/pro.txt) |
-| 🟧 **Pro++** | 1.769.650 | Pro + Social + Chats + Anti-Piracy + stärkerer Umgehungsschutz | Strengere Familiennetze | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/pro-plus.txt) |
-| 🟥 **Ultimate** | 2.347.190 | Maximale Family-Filterung ohne Allow-Only-Prinzip | Stark kontrollierte Geräte | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/ultimate.txt) |
+| 🟧 **Pro++** | 1.769.656 | Pro + Social + Chats + Anti-Piracy + stärkerer Umgehungsschutz | Strengere Familiennetze | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/pro-plus.txt) |
+| 🟥 **Ultimate** | 2.347.196 | Maximale Family-Filterung ohne Allow-Only-Prinzip | Stark kontrollierte Geräte | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/family/main/ultimate.txt) |
 
 <details>
 <summary><strong>📂 Einzelne Family-Listen anzeigen</strong></summary>
@@ -370,15 +370,15 @@ Bei Pi-hole v5 müssten die erlaubten Domains einzeln bzw. per eigenem Importmec
 | 🟩 **Light** | 31.392 | Eindeutige Werbung + sichere Tracker | Maximale Kompatibilität | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/light.txt) |
 | 🟦 **Normal** | 55.932 | Light + allgemeines Tracking + Analytics | Normale Nutzung | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/normal.txt) |
 | 🟨 **Pro ⭐** | 83.565 | Normal + Social + Mobile + App Tracking | **Die meisten Nutzer** | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/pro.txt) |
-| 🟧 **Pro++** | 344.214 | Pro + Affiliate + Conversion + aggressive Tracker | Privacy-orientierte Nutzer | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/pro-plus.txt) |
-| 🟥 **Ultimate** | 348.192 | Maximale Ads-/Tracking-Abdeckung | Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/ultimate.txt) |
+| 🟧 **Pro++** | 344.220 | Pro + Affiliate + Conversion + aggressive Tracker | Privacy-orientierte Nutzer | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/pro-plus.txt) |
+| 🟥 **Ultimate** | 348.198 | Maximale Ads-/Tracking-Abdeckung | Experten | [Liste öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/main/ultimate.txt) |
 
 <details>
 <summary><strong>📂 Einzelne Werbung-&-Tracking-Listen anzeigen</strong></summary>
 
 | Name | Einträge | Funktion | Liste anzeigen |
 | --- | :---: | --- | --- |
-| 📣 **Ads / Werbung** | 218.123 | Klassische Werbenetzwerke und Ad-Delivery. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/ads.txt) |
+| 📣 **Ads / Werbung** | 218.128 | Klassische Werbenetzwerke und Ad-Delivery. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/ads.txt) |
 | 🪟 **Pop-Up Ads** | 512 | Pop-up- und Pop-under-Werbung. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/pop-up-ads.txt) |
 | 🔗 **Affiliate Tracking** | 608 | Affiliate-, Referral- und Conversion-Tracking. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/affiliate-tracking.txt) |
 | ⚠️ **Aggressive Privacy** | 625 | Aggressivere Privacy-Endpunkte mit höherem Breakage-Risiko. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/aggressive-privacy.txt) |
@@ -397,14 +397,14 @@ Bei Pi-hole v5 müssten die erlaubten Domains einzeln bzw. per eigenem Importmec
 | 🧩 **Native Tracking** | 587 | Integrierte Tracker von OS, Apps und Geräten. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/native-tracking.txt) |
 | ✉️ **Newsletter Tracking** | 156 | Newsletter- und Mail-Tracking. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/newsletter-tracking.txt) |
 | 💳 **Payment Tracking** | 17 | Tracking rund um Zahlungsprozesse. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/payment-tracking.txt) |
-| 🔔 **Push Notifications** | 73 | Ausgewählte Push-/Notification-Endpunkte. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/push-notifications.txt) |
+| 🔔 **Push Notifications** | 74 | Ausgewählte Push-/Notification-Endpunkte. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/push-notifications.txt) |
 | ⭐ **Recommendations** | 360 | Empfehlungs- und Personalisierungsdienste. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/recommendations.txt) |
 | 🔎 **Search Tracking** | 1 | Such- und Search-Tracking. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/search-tracking.txt) |
 | 📈 **SEO Tracking** | 115 | SEO-/Marketing-Messsysteme. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/seo-tracking.txt) |
 | 🎥 **Session Replay** | 195 | Session-Replay und Verhaltensaufzeichnung. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/session-replay.txt) |
 | 👥 **Social Tracking** | 29 | Tracking sozialer Netzwerke. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/social-tracking.txt) |
 | 📡 **Telemetry** | 27.984 | Allgemeine Telemetrie-Endpunkte. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/telemetry.txt) |
-| 👁️ **Trackers** | 106.915 | Große allgemeine Tracker-Liste. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/trackers.txt) |
+| 👁️ **Trackers** | 106.916 | Große allgemeine Tracker-Liste. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/trackers.txt) |
 | 🟣 **Tracking Pixels** | 866 | Tracking-Pixel und Beacons. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/tracking-pixels.txt) |
 | 🔁 **Tracking Redirects** | 306 | Tracking-Weiterleitungen und Redirector-Infrastruktur. | [Öffnen](https://raw.githubusercontent.com/BlackRabbitZ/BlackRabbitZ-DNS-Blocklists/main/lists/privacy/full/tracking-redirects.txt) |
 

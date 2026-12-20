@@ -5,7 +5,7 @@
 # License: GPL-3.0-only; siehe THIRD_PARTY.md fuer Drittquellen
 # Sources: BlackRabbitZ: Block List Project; Pi-hole Query-Log Review 2026-10-03
 # Risk: niedrig-mittel
-# Entries: 106915
+# Entries: 106916
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 #
@@ -105523,6 +105523,7 @@ www.astute-7-visionary.com
 www.astuteinnovative-operation.com
 www.attributionday.com
 www.bra.comunicacaodapg.com.br
+www.btd-zaz.tq-tungsten.com
 www.business-inventive.com
 www.c.bing.com
 www.casaneo.fr

@@ -5,7 +5,7 @@
 # License: GPL-3.0-only; siehe THIRD_PARTY.md fuer Drittquellen
 # Sources: BlackRabbitZ: Block List Project; AnudeepND; Pi-hole Query-Log Review 2026-10-03
 # Risk: niedrig
-# Entries: 218123
+# Entries: 218128
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 #
@@ -52595,6 +52595,7 @@ atrocityfingernail.com
 atropismlsuttxa.download
 atryzvsn.com
 ats-intl.everesttech.net
+ats-wrapper.privacymanager.io
 ats.everesttech.net
 ats.everesttech.netats.everesttech.net
 ats.otto.de
@@ -101003,6 +101004,7 @@ geo.oovvuu.com
 geo.opt8.co
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.q5media.net
 geo.qualaroo.com
 geo.query.yahoo.com
@@ -154477,6 +154479,7 @@ prebid.streema.com
 prebid.technoratimedia.com
 prebid.timesofindia.com
 prebid.yobee.it
+prebid2.cwi.re
 prebidbuilder.snigelweb.com
 prebidcdn.com
 prebidserver.io
@@ -175761,6 +175764,7 @@ sponsor1.com
 sponsor4cash.de
 sponsorads.de
 sponsorcounter.de
+sponsored-ads.amazon.de
 sponsored.com
 sponsoredby.me
 sponsoredlinks.nationalgeographic.com
@@ -178094,6 +178098,7 @@ static-direct.kameleoon.com
 static-down.hyprmx.com
 static-dscn.net
 static-eb.media.net
+static-eu.cleverpush.com
 static-euw1.dynamicyield.com
 static-failover.go.sonobi.com
 static-hwcdn.exoclick.com

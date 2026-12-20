@@ -5,7 +5,7 @@
 # License: GPL-3.0-only; siehe THIRD_PARTY.md fuer Drittquellen
 # Sources: BlackRabbitZ Family + Privacy + Security
 # Risk: hoch
-# Entries: 2347190
+# Entries: 2347196
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 # Generated: ja
@@ -343412,6 +343412,7 @@ ats-intl.everesttech.net
 ats-relaysetup.com
 ats-school.com
 ats-sks.ru
+ats-wrapper.privacymanager.io
 ats.by
 ats.everesttech.net
 ats.everesttech.netats.everesttech.net
@@ -953968,6 +953969,7 @@ geo.opt8.co
 geo.pcmag.com
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.prod.do.dsp.mp.microsoft.com
 geo.q5media.net
 geo.qualaroo.com
@@ -1673686,6 +1673688,7 @@ prebid.streema.com
 prebid.technoratimedia.com
 prebid.timesofindia.com
 prebid.yobee.it
+prebid2.cwi.re
 prebidbuilder.snigelweb.com
 prebidcdn.com
 prebidmanager.com
@@ -1930390,6 +1930393,7 @@ sponsorads.de
 sponsorchat.com
 sponsorcounter.de
 sponsordetails.com
+sponsored-ads.amazon.de
 sponsored.com
 sponsoredby.me
 sponsoredcontent.com
@@ -1949303,6 +1949307,7 @@ static-down.hyprmx.com
 static-dscn.net
 static-eb.media.net
 static-eu-cdn.eporner.com
+static-eu.cleverpush.com
 static-euw1.dynamicyield.com
 static-failover.go.sonobi.com
 static-fe-tool.com
@@ -2192567,6 +2192572,7 @@ www.btcpromogiveback.com
 www.btcpromogivegroup.com
 www.btcpromos.info
 www.btcrane.eu
+www.btd-zaz.tq-tungsten.com
 www.btdirectnav.com
 www.btec.in
 www.btec.ir

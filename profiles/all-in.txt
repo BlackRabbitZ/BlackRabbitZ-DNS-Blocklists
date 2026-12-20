@@ -1,7 +1,7 @@
 # BlackRabbitZ DNS Blocklists
 # List: profiles/all-in.txt
 # Data method: Ultimate + Family + Network + Full Isolation + Block-All packages
-# Entries: 5118453
+# Entries: 5118459
 #
 0----q.tumblr.com
 0--0.info
@@ -690680,6 +690680,7 @@ ats-relaysetup.com
 ats-school.com
 ats-sks.ru
 ats-techsolutions.com
+ats-wrapper.privacymanager.io
 ats.by
 ats.co.uk
 ats.com.ni
@@ -1933899,6 +1933900,7 @@ geo.org.pk
 geo.pcmag.com
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.prod.do.dsp.mp.microsoft.com
 geo.q5media.net
 geo.qualaroo.com
@@ -3395384,6 +3395386,7 @@ prebid.streema.com
 prebid.technoratimedia.com
 prebid.timesofindia.com
 prebid.yobee.it
+prebid2.cwi.re
 prebidbuilder.snigelweb.com
 prebidcdn.com
 prebidmanager.com
@@ -3918383,6 +3918386,7 @@ sponsorclient.com
 sponsorcounter.de
 sponsordata.xyz
 sponsordetails.com
+sponsored-ads.amazon.de
 sponsored-ate.gl.at.ply.gg
 sponsored.com
 sponsored.xyz
@@ -3953306,6 +3953310,7 @@ static-dscn.net
 static-dsl.realworld.net.au
 static-eb.media.net
 static-eu-cdn.eporner.com
+static-eu.cleverpush.com
 static-euw1.dynamicyield.com
 static-exp1.auth.linstagram.win
 static-failover.go.sonobi.com
@@ -4607437,6 +4607442,7 @@ www.btcx4.com
 www.btcxfacebook.com
 www.btcyoutube.com
 www.btczqslb.yaohuan.me
+www.btd-zaz.tq-tungsten.com
 www.btdesign.agency
 www.btdirectnav.com
 www.btec.in

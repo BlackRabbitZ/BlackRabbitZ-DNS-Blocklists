@@ -5,7 +5,7 @@
 # License: GPL-3.0-only; siehe THIRD_PARTY.md fuer Drittquellen
 # Sources: BlackRabbitZ Family + Privacy Normal
 # Risk: mittel-hoch
-# Entries: 1769650
+# Entries: 1769656
 # Format: Plain domains, eine Domain pro Zeile
 # Build model: Single file; keine Part-/MiB-Aufteilung
 # Generated: ja
@@ -248733,6 +248733,7 @@ atrylplus.tumblr.com
 atryzvsn.com
 ats-intl.everesttech.net
 ats-sks.ru
+ats-wrapper.privacymanager.io
 ats.everesttech.net
 ats.everesttech.netats.everesttech.net
 ats.otto.de
@@ -709509,6 +709510,7 @@ geo.opt8.co
 geo.pcmag.com
 geo.perezhilton.com
 geo.play.it
+geo.privacymanager.io
 geo.prod.do.dsp.mp.microsoft.com
 geo.q5media.net
 geo.qualaroo.com
@@ -1255094,6 +1255096,7 @@ prebid.streema.com
 prebid.technoratimedia.com
 prebid.timesofindia.com
 prebid.yobee.it
+prebid2.cwi.re
 prebidbuilder.snigelweb.com
 prebidcdn.com
 prebidmanager.com
@@ -1463007,6 +1463010,7 @@ sponsorads.de
 sponsorchat.com
 sponsorcounter.de
 sponsordetails.com
+sponsored-ads.amazon.de
 sponsored.com
 sponsoredby.me
 sponsoredcontent.com
@@ -1479786,6 +1479790,7 @@ static-down.hyprmx.com
 static-dscn.net
 static-eb.media.net
 static-eu-cdn.eporner.com
+static-eu.cleverpush.com
 static-euw1.dynamicyield.com
 static-failover.go.sonobi.com
 static-fe-tool.com
@@ -1682210,6 +1682215,7 @@ www.bsitm3.com
 www.bsw.digitru.st
 www.bt.emsecure.net
 www.btc.com
+www.btd-zaz.tq-tungsten.com
 www.btdirectnav.com
 www.btnativedirect.com
 www.btnativenav.com
